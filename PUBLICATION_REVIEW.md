@@ -2,7 +2,7 @@
 
 Stand: 2026-05-23
 
-Projekt: richard_IT e.K. Website
+Projekt: Thorsten Richarz | richard_IT Website
 
 ## Repository
 
@@ -35,7 +35,7 @@ Letzter bestätigter Stand:
 ## Veröffentlichungsziel
 
 Die Website soll öffentlich auftreten als ruhige, sachliche und handwerklich saubere
-Präsenz von richard_IT e.K..
+Präsenz von Thorsten Richarz | richard_IT.
 
 Ziel ist Vertrauen durch:
 
@@ -227,9 +227,9 @@ Kontakt:
 - E Mail:
   `richard_IT@eclipso.de`
 - Telefon sichtbar:
-  `017641504218`
+  `017673609716`
 - Telefon Link:
-  `tel:+4917641504218`
+  `tel:+4917673609716`
 
 Bewertung:
 
@@ -243,8 +243,8 @@ Gefundene erwartete Treffer:
 
 - `mailto:richard_IT@eclipso.de`
 - `Telefon`
-- `tel:+4917641504218`
-- `017641504218'  
+- `tel:+4917673609716`
+- `017673609716'  
 Nicht gefunden:
 
 - HubSpot
