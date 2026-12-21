@@ -2,12 +2,12 @@
 
 Stand: 2026-05-23
 
-Projekt: richard_IT e.K. Website
+Projekt: Thorsten Richarz | richard_IT Website
 
 ## Ziel
 
-Die Website von richard_IT e.K. soll eine ruhige, ehrliche, rechtlich unauffällige und
-technisch saubere Online Präsenz sein.
+Die Website von Thorsten Richarz | richard_IT soll eine ruhige, ehrliche, 
+rechtlich unauffällige und technisch saubere Online Präsenz sein.
 
 Sie soll keine aggressive Marketingseite sein, sondern Vertrauen schaffen durch:
 
@@ -80,8 +80,8 @@ Der Nutzer hat bestätigt:
 
 ## Öffentlichkeitslinie
 
-Die Haltung von richard_IT e.K. soll nicht laut ideologisch benannt werden, sondern über Werte
-spürbar werden:
+Die Haltung von Thorsten Richarz | richard_IT soll nicht laut ideologisch benannt werden, 
+sondern über Werte spürbar werden:
 
 - Würde der Arbeit
 - Technik dient Menschen
